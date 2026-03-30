@@ -1,4 +1,4 @@
-## Diabetes-Prediction-using-KNN
+# Diabetes-Prediction-using-KNN
 Overview This project applies K-Nearest Neighbors (KNN) classification to predict diabetes outcomes based on patient health metrics.
 The workflow includes Exploratory Data Analysis (EDA), data preprocessing, domain-specific analysis, model creation, evaluation & validation, and data balancing using SMOTE to improve accuracy.
 
@@ -6,8 +6,8 @@ The workflow includes Exploratory Data Analysis (EDA), data preprocessing, domai
 
 Source: Pima Indians Diabetes Dataset
 Rows: 768
-# Features:
 
+## Features:
 Pregnancies
 Glucose
 BloodPressure
@@ -19,7 +19,7 @@ Age
 Target Variable: Outcome (0 = Non-diabetic, 1 = Diabetic)
 
 
-🔎 Project Workflow
+## Project Workflow
 1. Exploratory Data Analysis (EDA)
 Checked distributions of features (histograms, boxplots).
 
@@ -73,7 +73,7 @@ Improved recall and F1-score significantly after balancing.
 
 Example: “Recall improved from 74% to 88% after SMOTE.”
 
-📈 Results
+## Results
 Best KNN model achieved:
 
 Accuracy: ~78%
